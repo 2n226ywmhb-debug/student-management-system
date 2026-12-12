@@ -70,6 +70,7 @@ def start_application():
 
 
 # Main setup process
+
 def main():
     print("Starting automated setup...")
 
@@ -81,7 +82,11 @@ def main():
         setup_database()
 
         print("Setup completed successfully!")
-        start_application()
+
+        if os.environ.get("CI") == "true":
+            print("CI environment detected. Skipping application startup.")
+        else:
+            start_application()
 
     except KeyboardInterrupt:
         print("Application stopped.")
