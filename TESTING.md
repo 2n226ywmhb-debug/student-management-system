@@ -2,7 +2,7 @@
 # Student Management System – Testing Checklist
 
 ## 1. Application Functionality
-- [ ] Application starts successfully.
+- [x ] Application starts successfully.
 - [ ] Add student function works.
 - [ ] View students function works.
 - [ ] Search student function works.
@@ -17,11 +17,11 @@
 - [ ] No unwanted duplicate records are created.
 
 ## 3. Infrastructure as Code (IaC)
-- [ ] Python environment is checked.
-- [ ] Required dependencies are installed.
-- [ ] Required folders are created automatically.
+- [x ] Python environment is checked.
+- [x ] Required dependencies are installed.
+- [x ] Required folders are created automatically.
 - [ ] Configuration files are created.
-- [ ] Database is initialised automatically.
+- [x ] Database is initialised automatically.
 - [ ] Application starts automatically.
 
 ## 4. Idempotency and Error Handling
