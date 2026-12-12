@@ -46,9 +46,8 @@ def index():
     conn.close()
 
    
-    conn.close()
 
-    return "Temporary test failure", 500
+    return render_template("index.html", students=students, search=search)
 
 
 
