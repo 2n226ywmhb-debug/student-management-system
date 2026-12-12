@@ -45,7 +45,11 @@ def index():
 
     conn.close()
 
-    return render_template("index.html", students=students, search=search)
+   
+    conn.close()
+
+    return "Temporary test failure", 500
+
 
 
 # Add new student
