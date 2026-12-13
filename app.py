@@ -47,7 +47,7 @@ def index():
 
    
 
-    return "Homepage error", 500
+    return render_template("index.html", students=students, search=search)
 
 
 
