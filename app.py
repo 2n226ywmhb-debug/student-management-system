@@ -60,7 +60,7 @@ def add_student():
     programme = request.form["programme"].strip()
 
     if not all([name, matric_no, email, programme]):
-        return "Please fill in all fields.", 400
+        return "Please fill in all fields.", 200
 
     conn = get_db_connection()
 
