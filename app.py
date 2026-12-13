@@ -73,7 +73,7 @@ def add_student():
         conn.commit()
 
     except sqlite3.IntegrityError:
-        return "Matric number already exists.", 200
+        return "Matric number already exists.", 400
 
     finally:
         conn.close()
